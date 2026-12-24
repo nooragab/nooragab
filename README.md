@@ -14,7 +14,7 @@ href="https://nooragab.vercel.app/" title="Portfolio Website"><img width="22" sr
 <p align="center">
   Hi, I'm Nour Ragab, a Computer Science student at Damietta University 🎓
   <br>
-  🤖 Interested in AI Engineering and software development.
+  🤖 Interested in AI/ML Engineering and software development.
 </p>
 
 <br>
