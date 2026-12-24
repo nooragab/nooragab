@@ -3,7 +3,7 @@
 </h1>
 
 <h5 align="center">
-  <code><a href="mailto:nourragab2811@gmail.com" title="Send me an Email"><img width="22" src="https://cdn.simpleicons.org/gmail/EA4335"> Gmail</a></code>
+  <code><a href="https://mail.google.com/mail/?view=cm&fs=1&to=nourragab2811@gmail.com" title="Send me an Email"><img width="22" src="https://cdn.simpleicons.org/gmail/EA4335"> Gmail</a></code>
   <code><a href="https://www.linkedin.com/in/nour-ragab/" title="LinkedIn Profile"><img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"> LinkedIn</a></code>
   <code><a 
 href="https://nooragab.vercel.app/" title="Portfolio Website"><img width="22" src="https://cdn.simpleicons.org/vercel/888888"> Portfolio</a></code> 
@@ -51,7 +51,6 @@ href="https://nooragab.vercel.app/" title="Portfolio Website"><img width="22" sr
     <img
       alt="GitHub contribution snake animation"
       src="https://raw.githubusercontent.com/nooragab/nooragab/output/github-contribution-grid-snake.svg"
-        "
     />
   </picture>
 </p>
